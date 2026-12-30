@@ -1,5 +1,7 @@
 # Windrift
 
+> **Windrift is no longer in development.** This repository is archived and read-only. The code remains available to use and fork, but there will be no further updates, including security fixes.
+
 A JavaScript framework for writing mutable narratives
 
 ![Integration tests](https://github.com/lizadaly/windrift/actions/workflows/playwright.yml/badge.svg)
